@@ -6,6 +6,8 @@ func main() {
 	// phase1.BelajarString()
 	// phase1.BelajarVariable()
 	// phase1.DataTypes()
-	phase1.BelajarConst()
+	// phase1.BelajarConst()
+	// phase1.Array()
+	phase1.Slice()
 
 }
