@@ -8,6 +8,6 @@ func main() {
 	// phase1.DataTypes()
 	// phase1.BelajarConst()
 	// phase1.Array()
-	phase1.Slice()
-
+	// phase1.Slice()
+	phase1.Condition()
 }
