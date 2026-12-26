@@ -1,10 +1,6 @@
 package main
 
-import (
-	"fmt"
-
-	phase1 "github.com/silvanusthesia77/FTGO-PO-Hactiv8/Phase1"
-)
+import phase1 "github.com/silvanusthesia77/FTGO-PO-Hactiv8/Phase1"
 
 func main() {
 	// phase1.BelajarString()
@@ -53,13 +49,8 @@ func main() {
 		fmt.Println("After :", a)
 	*/
 
-	var biodata phase1.Biodata
-	biodata.Name = "Thoby"
-	biodata.Age = 20
-	biodata.Hobby = "Football"
-	fmt.Println(biodata.Name)
-	fmt.Println(biodata.Age)
-	fmt.Println(biodata.Hobby)
+	// phase1.Struc()
+	phase1.Profil()
 }
 
-// 3===15 : Struct (Initializing struct)
+// Struct (Anonymous struct) 18
